@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title">
+  <title id="title">Paars mini vleermuis figuurtje</title>
+  <path fill="#a98ce8" stroke="#564176" stroke-linejoin="round" stroke-width="5" d="M69 75 55 35 92 60zm82 0 14-40-37 25z"/>
+  <path fill="#a98ce8" stroke="#564176" stroke-width="5" d="M50 104c0-38 26-65 60-65s60 27 60 65c0 42-26 72-60 72s-60-30-60-72z"/>
+  <path fill="#7a67c7" stroke="#564176" stroke-linejoin="round" stroke-width="5" d="M56 116 17 91l6 37-17 24 53-10zm108 0 39-25-6 37 17 24-53-10z"/>
+  <circle cx="88" cy="103" r="12" fill="#27213c"/>
+  <circle cx="132" cy="103" r="12" fill="#27213c"/>
+  <circle cx="84" cy="99" r="4" fill="#fff"/>
+  <circle cx="128" cy="99" r="4" fill="#fff"/>
+  <path fill="#fff3fb" d="M95 123h9l-4 13zm21 0h9l-4 13z"/>
+  <path fill="none" stroke="#564176" stroke-linecap="round" stroke-width="5" d="M96 122c7 7 21 7 28 0"/>
+  <circle cx="72" cy="126" r="11" fill="#f28aa2" opacity=".55"/>
+  <circle cx="148" cy="126" r="11" fill="#f28aa2" opacity=".55"/>
+</svg>

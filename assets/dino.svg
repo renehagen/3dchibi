@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title">
+  <title id="title">Groen mini dino figuurtje</title>
+  <path fill="#9fe0b5" stroke="#486a58" stroke-width="5" d="M48 133c0-52 31-91 76-91 32 0 58 23 58 54 0 43-30 87-82 87-31 0-52-20-52-50z"/>
+  <path fill="#e6ffe8" d="M86 137c0-31 20-53 48-53 18 0 32 9 40 22-8 43-37 77-74 77-9 0-17-2-24-6 2-15 5-28 10-40z"/>
+  <path fill="#7ac997" stroke="#486a58" stroke-linejoin="round" stroke-width="5" d="m79 48 9-24 18 18 12-25 17 25 15-18 7 28"/>
+  <circle cx="98" cy="91" r="12" fill="#25352d"/>
+  <circle cx="147" cy="91" r="12" fill="#25352d"/>
+  <circle cx="94" cy="87" r="4" fill="#fff"/>
+  <circle cx="143" cy="87" r="4" fill="#fff"/>
+  <path fill="none" stroke="#486a58" stroke-linecap="round" stroke-width="5" d="M113 117c6 5 15 5 21 0"/>
+  <circle cx="78" cy="115" r="12" fill="#ef8fa2" opacity=".55"/>
+  <circle cx="168" cy="115" r="12" fill="#ef8fa2" opacity=".55"/>
+  <path fill="#9fe0b5" stroke="#486a58" stroke-linecap="round" stroke-width="5" d="M51 138c-25 2-34-20-21-36 10-12 24-6 28 5"/>
+  <path fill="#78c890" stroke="#486a58" stroke-linecap="round" stroke-width="5" d="M86 181v17m56-17v17"/>
+</svg>

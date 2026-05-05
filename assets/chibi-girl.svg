@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-labelledby="title">
+  <title id="title">Chibi figuurtje met kattenmuts</title>
+  <defs>
+    <linearGradient id="skin" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ffe3cf"/>
+      <stop offset="1" stop-color="#ffc8b6"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" x2="1">
+      <stop stop-color="#ffb4c8"/>
+      <stop offset="1" stop-color="#f1769a"/>
+    </linearGradient>
+  </defs>
+  <path fill="#ffe5dd" stroke="#6b3846" stroke-width="5" d="M64 83 45 30c-2-7 6-13 12-8l41 34zm132 0 19-53c2-7-6-13-12-8l-41 34z"/>
+  <path fill="#fff2ec" stroke="#6b3846" stroke-width="5" d="M33 100c0-51 39-82 96-82s98 31 98 82c0 43-25 69-31 94H63c-5-25-30-51-30-94z"/>
+  <path fill="#f6a3b8" d="M72 84c19-28 35-35 57-35s42 8 60 35c-6 7-17 13-30 15-12-18-47-18-60 0-11-2-21-8-27-15z"/>
+  <path fill="url(#skin)" stroke="#6b3846" stroke-width="5" d="M66 115c0-39 29-64 63-64s64 25 64 64c0 41-25 72-64 72s-63-31-63-72z"/>
+  <path fill="#f5a2b7" d="M82 83c18 9 50 10 80-16 22 20 19 48 16 61-9-21-29-30-50-30-22 0-39 9-49 29-4-12-6-32 3-44z"/>
+  <circle cx="103" cy="123" r="13" fill="#4b2a30"/>
+  <circle cx="155" cy="123" r="13" fill="#4b2a30"/>
+  <circle cx="99" cy="118" r="4" fill="#fff"/>
+  <circle cx="151" cy="118" r="4" fill="#fff"/>
+  <path fill="none" stroke="#6b3846" stroke-linecap="round" stroke-width="5" d="M121 144c7 7 17 7 24 0"/>
+  <circle cx="87" cy="145" r="13" fill="#f7859c" opacity=".55"/>
+  <circle cx="172" cy="145" r="13" fill="#f7859c" opacity=".55"/>
+  <path fill="url(#pink)" stroke="#6b3846" stroke-width="5" d="M83 179h93c15 0 28 13 28 28v20H55v-20c0-15 13-28 28-28z"/>
+  <path fill="#fff8f5" d="M129 215c-18-12-23-21-21-29 2-10 14-12 21-3 7-9 19-7 21 3 2 8-3 17-21 29z"/>
+  <circle cx="84" cy="230" r="21" fill="#ffe3cf" stroke="#6b3846" stroke-width="5"/>
+  <circle cx="175" cy="230" r="21" fill="#ffe3cf" stroke="#6b3846" stroke-width="5"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title">
+  <title id="title">Sleutelhanger met pootje en sterren</title>
+  <path fill="none" stroke="#b66c35" stroke-width="10" d="M110 55a31 31 0 1 0 0 .1z"/>
+  <path fill="none" stroke="#b66c35" stroke-linecap="round" stroke-width="8" d="M110 86v30"/>
+  <path fill="#fff1eb" stroke="#8e594f" stroke-width="5" d="M63 139c0-27 21-49 47-49s47 22 47 49c0 30-20 46-47 46s-47-16-47-46z"/>
+  <circle cx="82" cy="123" r="14" fill="#ffadbd" stroke="#8e594f" stroke-width="4"/>
+  <circle cx="110" cy="112" r="15" fill="#ffadbd" stroke="#8e594f" stroke-width="4"/>
+  <circle cx="138" cy="123" r="14" fill="#ffadbd" stroke="#8e594f" stroke-width="4"/>
+  <path fill="#ffadbd" stroke="#8e594f" stroke-width="4" d="M84 158c4-20 15-31 26-31s22 11 26 31c3 15-7 24-26 24s-29-9-26-24z"/>
+  <path fill="#ffd56f" stroke="#9a6d2f" stroke-linejoin="round" stroke-width="4" d="m41 87 8 16 18 3-13 13 3 18-16-8-16 8 3-18-13-13 18-3zm139-2 6 12 13 2-10 9 3 13-12-6-12 6 2-13-9-9 13-2z"/>
+</svg>
